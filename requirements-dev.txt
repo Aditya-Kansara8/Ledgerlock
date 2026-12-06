@@ -1,0 +1,6 @@
+# Host-side tooling (Python 3.12). The Airflow containers have their own pins in the Dockerfile.
+dbt-core==1.12.8
+dbt-postgres==1.11.0
+pydantic==2.14.2
+psycopg[binary]==3.3.6
+pytest==8.4.2
